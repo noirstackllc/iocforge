@@ -49,7 +49,10 @@ python -m build
 
 ## Publishing
 
-Choose an available PyPI distribution name (currently configured as `iocforge-cli`), update project metadata, and configure PyPI Trusted Publishing for your repository. The release workflow publishes only on GitHub Releases.
+After updating the package version, push the matching tag (for example,
+`v0.1.1`). GitHub Actions verifies the tag, builds the distributions, validates
+them with Twine, and publishes using the repository's `PYPI_API_TOKEN` Actions
+secret. Ordinary branch pushes never publish a release.
 
 Copyright © 2026 Noir Stack LLC. Licensed under the
 [Proprietary Software License — Free Use, No Modification](LICENSE).
