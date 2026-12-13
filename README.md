@@ -1,5 +1,7 @@
 # IOCForge
 
+[![PyPI](https://img.shields.io/pypi/v/iocforge-cli)](https://pypi.org/project/iocforge-cli/) [![GitHub](https://img.shields.io/badge/source-GitHub-181717)](https://github.com/noirstackllc/iocforge)
+
 Offline threat indicator extraction and normalization for incident responders, threat-intelligence analysts, and OSINT workflows.
 
 **Features:** extracts IPv4 addresses, domains, HTTP(S) URLs, MD5, SHA-1, and SHA-256 hashes; refangs common `hxxp`, `[.]`, `(.)`, and `[:]` notation; deduplicates; exports JSON, CSV, and basic STIX 2.1 Indicator bundles. Does **not** make network requests, scan hosts, or enrich indicators.
@@ -7,6 +9,12 @@ Offline threat indicator extraction and normalization for incident responders, t
 ## Installation
 
 Python 3.10+:
+
+```bash
+pip install iocforge-cli
+```
+
+For development:
 
 ```bash
 python -m pip install -e ".[dev]"
@@ -54,5 +62,10 @@ After updating the package version, push the matching tag (for example,
 them with Twine, and publishes using the repository's `PYPI_API_TOKEN` Actions
 secret. Ordinary branch pushes never publish a release.
 
-Copyright © 2026 Noir Stack LLC. Licensed under the
-[Proprietary Software License — Free Use, No Modification](LICENSE).
+Copyright © 2026 Hira Barton and Noir Stack LLC. Licensed under the
+[Proprietary Software License - Free Use, No Modification](https://github.com/noirstackllc/iocforge/blob/main/LICENSE).
+
+## Notice
+
+Copyright (c) 2026 Hira Barton and Noir Stack LLC. All rights reserved. See
+[NOTICE](https://github.com/noirstackllc/iocforge/blob/main/NOTICE).

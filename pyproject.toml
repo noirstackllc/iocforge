@@ -4,12 +4,14 @@ build-backend = "hatchling.build"
 
 [project]
 name = "iocforge-cli"
-version = "0.1.0"
+version = "0.1.2"
 description = "Offline threat indicator extraction, normalization and reporting"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Proprietary Software License — Free Use, No Modification" }
-authors = [{name = "Noir Stack LLC"}]
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
+authors = [{name = "Hira Barton"}, {name = "Noir Stack LLC", email = "info@noirstack.com"}]
+maintainers = [{name = "Hira Barton"}, {name = "Noir Stack LLC", email = "info@noirstack.com"}]
 keywords = ["ioc", "threat-intelligence", "dfir", "osint", "stix"]
 classifiers = ["Programming Language :: Python :: 3", "Programming Language :: Python :: 3 :: Only", "Topic :: Security"]
 
@@ -18,6 +20,13 @@ dev = ["pytest>=8", "ruff>=0.6", "build>=1.2"]
 
 [project.scripts]
 iocforge = "iocforge.cli:main"
+
+[project.urls]
+Homepage = "https://noirstack.com"
+Repository = "https://github.com/noirstackllc/iocforge"
+Issues = "https://github.com/noirstackllc/iocforge/issues"
+License = "https://github.com/noirstackllc/iocforge/blob/main/LICENSE"
+Notice = "https://github.com/noirstackllc/iocforge/blob/main/NOTICE"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/iocforge"]
