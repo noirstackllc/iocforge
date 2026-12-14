@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.4] - 2026-12-14
+
+### Changed
+
+- Pointed the PyPI GitLab project link at the consolidated `noirstackllc` namespace.
+
 ## [0.1.3] - 2026-12-13
 
 ### Changed
